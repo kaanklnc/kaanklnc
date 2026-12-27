@@ -1,63 +1,42 @@
-# Kaan Kılınç — Developer Profile
+# Kaan Kılınç
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=36BCF7&size=26&center=true&vCenter=true&width=600&lines=React+Developer;Cyber+Security+Enthusiast;Embedded+Systems+Learner;C%2B%2B+%7C+TypeScript+%7C+Python;Always+learning+new+things!">
-</p>
+**Embedded Systems & Bare-Metal Firmware Developer**
 
----
-
-## 🚀 About Me
-Hi! I'm **Kaan Kılınç**, a developer focused on **React** and **Embedded Systems**.  
-I enjoy learning new technologies, experimenting with ideas, and building practical projects.
+Focused on low-level C programming, ARM Cortex-M microcontrollers, and register-level peripheral driver development without vendor abstraction layers. I enjoy working close to the hardware—from custom startup code and linker scripts to interrupt-driven firmware architecture and hardware bring-up.
 
 ---
 
-## 🛠️ Skills & Technologies
+### Core Focus
 
-### 🌐 Frontend
-- ⚛️ **React / React Native**
-- 📱 Expo
-- 🎨 HTML • CSS • JavaScript • TypeScript
-- 🔍 Next.js (Semantic search-based projects)
-
-### 💻 Software & Backend
-- 🐍 **Python**
-- ➕ **C++**
-- 🟦 **TypeScript**
-- 🔧 Node.js
-- 🔐 Basic Cyber Security (pentesting fundamentals)
-- 🔩 Arduino, ESP32, embedded programming
-
-### 🔧 Tools & Workflow
-- Git & GitHub  
-- VS Code  
-- Linux (Mint)  
-- Postman  
-- Docker  
+- **Bare-Metal Firmware:** Register-level driver design directly from reference manuals (zero HAL / CMSIS dependencies)
+- **System Bring-Up:** Custom linker scripts (`.ld`), vector tables, startup routines, and clock tree configuration
+- **Firmware Architecture:** Layered separation between MCU drivers (`mcu/`), board support packages (`bsp/`), and application logic
+- **Debugging & Verification:** On-chip debugging with OpenOCD, GDB, and ST-Link
 
 ---
 
-## 📦 Programming Languages (Logos)
+### Technical Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,typescript,cpp,python,nodejs,js,html,css,linux,arduino,github,docker" />
-</p>
-
----
-
-## 🔥 Current Projects
-- AI-powered chatbot built with React Native
-- Commercial Website's with Next.js
-- ESP32 / Arduino IoT mini projects  
-- Cyber security network & web analysis learning path  
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | C, C++, Python |
+| **MCUs & Architectures** | ARM Cortex-M3 (STM32F103), ESP32, AVR |
+| **Peripherals & Buses** | RCC, GPIO, EXTI, NVIC, Timers, PWM, ADC, UART, SPI, I²C |
+| **Toolchain & Debug** | `arm-none-eabi-gcc`, Make, Linker Scripts, OpenOCD, GDB, ST-Link V2, STM32CubeIDE |
+| **Environment** | Linux, Git, VS Code |
 
 ---
 
-## 📫 Contact
-📧 **kaanklncdevelopment@gmail.com**
+### Featured Projects
+
+- **[stm32f103c8t6_bare_metal_driver](https://github.com/kaanklnc/stm32f103c8t6_bare_metal_driver)**  
+  Pure bare-metal C firmware and modular peripheral driver suite for the STM32F103C8T6 (Blue Pill). Implements custom startup code, linker script, 72 MHz PLL clock configuration, hardware interrupts (EXTI/NVIC), timers/PWM, ADC, I²C, SPI, and an interrupt-driven UART CLI—organized into `mcu/`, `bsp/`, and `application/` layers with zero HAL/CMSIS.
+
+- **[Arduino-Light-Following-Robot-Car](https://github.com/kaanklnc/Arduino-Light-Following-Robot-Car)**  
+  Sensor-driven autonomous light-tracking robot platform implemented in C++ with differential motor control.
 
 ---
 
-## 🎯 Personal Motto
-> *"Be better than yesterday — every single day."*
+### Contact
 
+- Email: [kaanklncdevelopment@gmail.com](mailto:kaanklncdevelopment@gmail.com)
