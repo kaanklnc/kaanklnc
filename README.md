@@ -1,17 +1,17 @@
 # Kaan Kılınç
 
-**Embedded Systems & Bare-Metal Firmware Developer**
+**Computer Engineering Student · Embedded Systems & Bare-Metal Programming**
 
-Focused on low-level C programming, ARM Cortex-M microcontrollers, and register-level peripheral driver development without vendor abstraction layers. I enjoy working close to the hardware—from custom startup code and linker scripts to interrupt-driven firmware architecture and hardware bring-up.
+I am a Computer Engineering student with a strong interest in embedded systems, low-level C programming, and understanding how hardware works under the hood. I enjoy building bare-metal firmware on ARM Cortex-M microcontrollers—writing register-level drivers directly from reference manuals rather than relying on high-level abstractions.
 
 ---
 
-### Core Focus
+### What I Work On
 
-- **Bare-Metal Firmware:** Register-level driver design directly from reference manuals (zero HAL / CMSIS dependencies)
-- **System Bring-Up:** Custom linker scripts (`.ld`), vector tables, startup routines, and clock tree configuration
-- **Firmware Architecture:** Layered separation between MCU drivers (`mcu/`), board support packages (`bsp/`), and application logic
-- **Debugging & Verification:** On-chip debugging with OpenOCD, GDB, and ST-Link
+- **Bare-Metal Firmware:** Writing STM32 peripheral drivers directly from reference manuals without ST HAL or CMSIS
+- **Low-Level System Setup:** Custom linker scripts (`.ld`), startup code, vector tables, and clock tree configuration
+- **Modular Firmware Design:** Separating MCU drivers (`mcu/`), board support packages (`bsp/`), and application logic
+- **Hardware Debugging:** Flashing and debugging on-target with OpenOCD, GDB, and ST-Link
 
 ---
 
@@ -20,17 +20,17 @@ Focused on low-level C programming, ARM Cortex-M microcontrollers, and register-
 | Category | Technologies |
 | :--- | :--- |
 | **Languages** | C, C++, Python |
-| **MCUs & Architectures** | ARM Cortex-M3 (STM32F103), ESP32, AVR |
-| **Peripherals & Buses** | RCC, GPIO, EXTI, NVIC, Timers, PWM, ADC, UART, SPI, I²C |
+| **MCUs** | STM32F103 (ARM Cortex-M3), ESP32 |
+| **Peripherals & Protocols** | RCC, GPIO, EXTI, NVIC, Timers, PWM, ADC, UART, SPI, I²C |
 | **Toolchain & Debug** | `arm-none-eabi-gcc`, Make, Linker Scripts, OpenOCD, GDB, ST-Link V2, STM32CubeIDE |
 | **Environment** | Linux, Git, VS Code |
 
 ---
 
-### Featured Projects
+### Projects
 
 - **[stm32f103c8t6_bare_metal_driver](https://github.com/kaanklnc/stm32f103c8t6_bare_metal_driver)**  
-  Pure bare-metal C firmware and modular peripheral driver suite for the STM32F103C8T6 (Blue Pill). Implements custom startup code, linker script, 72 MHz PLL clock configuration, hardware interrupts (EXTI/NVIC), timers/PWM, ADC, I²C, SPI, and an interrupt-driven UART CLI—organized into `mcu/`, `bsp/`, and `application/` layers with zero HAL/CMSIS.
+  Pure bare-metal C firmware and modular driver architecture (`mcu/`, `bsp/`, `application/`) for the STM32F103C8T6 (Blue Pill) with zero HAL/CMSIS. Covers custom startup code, linker script, 72 MHz PLL clock setup, EXTI/NVIC interrupts, timers/PWM, ADC, I²C, SPI, and an interrupt-driven UART CLI.
 
 - **[Arduino-Light-Following-Robot-Car](https://github.com/kaanklnc/Arduino-Light-Following-Robot-Car)**  
   Sensor-driven autonomous light-tracking robot platform implemented in C++ with differential motor control.
