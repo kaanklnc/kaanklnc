@@ -1,6 +1,6 @@
 # Kaan Kılınç
 
-**Computer Engineering Student · Embedded Systems & Bare-Metal Programming**
+**Software Engineering Student · Embedded Systems & Bare-Metal Programming**
 
 I am a Computer Engineering student with a strong interest in embedded systems, low-level C programming, and understanding how hardware works under the hood. I enjoy building bare-metal firmware on ARM Cortex-M microcontrollers—writing register-level drivers directly from reference manuals rather than relying on high-level abstractions.
 
